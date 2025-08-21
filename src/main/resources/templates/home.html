@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BOOKSTORE</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand text-white" href="#">Book Store</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active text-white" aria-current="page" href="/">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" th:href="@{/available_books}">Available Books</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white" th:href="@{/my_books}">My Books</a>
+                </li>
+            </ul>
+            <div>
+                <a class="nav-link text-white" th:href="@{/book_register}">New Book Register</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Main content -->
+<div class="container text-center my-5">
+    <h1>WELCOME TO THE NEW BOOK STORE</h1>
+    <h6>Your Story Starts Here</h6>
+    <h6>Where Books Find You</h6>
+    <h6>Escape into a New World</h6>
+    <h6>One Page Closer to Magic</h6>
+    <h6>Curated Reads, Infinite Worlds</h6>
+
+    <img src="/images/BOOK.jfif" alt="This is a picture of kids reading a book" width="309" height="240">
+</div>
+
+<!-- Bootstrap Bundle JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
